@@ -16,7 +16,9 @@ Witness has two sides. Keep them apart and the rest makes sense.
 
 **1. The build side: where the proofs run.** This is always **Node.js on your
 dev machine or in CI**. You don't install a Shen compiler. Shen runs in-process
-through ShenScript, which is vendored in `vendor/shen-script`. Text is measured
+through pinned ShenScript 1.1.0-rc.1, providing community Shen 43.1/ec16a9f
+including PR 117. npm installs the exact fork release archive; the old
+`vendor/shen-script` tree is retained only for historical benchmarks. Text is measured
 with Pretext on a `node-canvas` canvas, so no browser is involved either.
 
 | Requirement | Notes |

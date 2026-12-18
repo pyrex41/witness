@@ -32,7 +32,7 @@ async function main() {
 
   // Test 5: textura-text builder
   console.log('5. textura-text...');
-  const textNode = await $.exec('(textura-text "Hello" "16px sans-serif" 20 200)');
+  const textNode = await $.exec('(textura-text "Hello" "16px sans-serif" 20 200 200 ellipsis)');
   console.assert(textNode.text === 'Hello', `Expected text "Hello", got ${textNode.text}`);
   console.assert(textNode.font === '16px sans-serif', `Expected font, got ${textNode.font}`);
   console.log(`   (textura-text "Hello" ...) = {text: "${textNode.text}", font: "${textNode.font}"} ✓`);

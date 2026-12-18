@@ -1,4 +1,6 @@
 node_modules/
+_build/
+__pycache__/
 *.log
 .DS_Store
 # .witness/ holds the Pretext measurement cache. The cache is the oracle every

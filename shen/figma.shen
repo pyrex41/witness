@@ -30,7 +30,7 @@
 
 \\ --- Absolute value ---
 
-(define abs
+(define witness-abs
   X -> (if (< X 0) (- 0 X) X))
 
 \\ --- Figma JSON → named position list ---
@@ -84,9 +84,9 @@
 
 \\ --- filter: keep elements matching predicate ---
 
-(define filter
+(define witness-filter
   _ [] -> []
-  F [X | Xs] -> (if (F X) [X | (filter F Xs)] (filter F Xs)))
+  F [X | Xs] -> (if (F X) [X | (witness-filter F Xs)] (witness-filter F Xs)))
 
 \\ --- mapcat: map then concatenate ---
 
@@ -205,11 +205,11 @@
 
 (define position-diff-values
   Fx Fy Fw Fh Cx Cy Cw Ch Tol ->
-    (filter (/. D (not (= D [])))
-      [(if (> (abs (- Fx Cx)) Tol) [x-diff Fx Cx] [])
-       (if (> (abs (- Fy Cy)) Tol) [y-diff Fy Cy] [])
-       (if (> (abs (- Fw Cw)) Tol) [w-diff Fw Cw] [])
-       (if (> (abs (- Fh Ch)) Tol) [h-diff Fh Ch] [])]))
+    (witness-filter (/. D (not (= D [])))
+      [(if (> (witness-abs (- Fx Cx)) Tol) [x-diff Fx Cx] [])
+       (if (> (witness-abs (- Fy Cy)) Tol) [y-diff Fy Cy] [])
+       (if (> (witness-abs (- Fw Cw)) Tol) [w-diff Fw Cw] [])
+       (if (> (witness-abs (- Fh Ch)) Tol) [h-diff Fh Ch] [])]))
 
 \\ --- Main entry point ---
 
@@ -227,9 +227,9 @@
 
 \\ --- Type declarations for public API ---
 
-(declare filter [[A --> boolean] --> [[list A] --> [list A]]])
+(declare witness-filter [[A --> boolean] --> [[list A] --> [list A]]])
 (declare read-file-string [string --> string])
-(declare abs [number --> number])
+(declare witness-abs [number --> number])
 (declare figma-json->positions [A --> [list [list A]]])
 (declare extract-figma-nodes [A --> [list A]])
 (declare figma-node-position [A --> [list A]])

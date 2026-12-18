@@ -11,7 +11,7 @@
 \\ --- Ceiling helper (pure Shen — works on any Shen implementation) ---
 \\ Only used for positive pixel widths in error messages.
 
-(define ceiling
+(define witness-ceiling
   X -> (ceiling-walk X 0))
 
 (define ceiling-walk
@@ -22,7 +22,7 @@
 
 (define make-layout-error
   Text Font MeasuredW AvailW ->
-    (let CeilW (ceiling MeasuredW)
+    (let CeilW (witness-ceiling MeasuredW)
       [error-report
         "W0200"
         "layout-proof"
@@ -82,7 +82,7 @@
 
 \\ --- Type declarations ---
 
-(declare ceiling [number --> number])
+(declare witness-ceiling [number --> number])
 (declare make-layout-error [string --> [string --> [number --> [number --> [list A]]]]])
 (declare error-code [[list A] --> string])
 (declare error-message [[list A] --> string])

@@ -30,8 +30,8 @@ jobs:
       # engine (cli/shen-check.js). The native kernel is built only in the
       # scheduled cross-check job below.
 
-      - name: npm install
-        run: npm install
+      - name: Install locked dependencies
+        run: npm ci
 
       # The Pretext measurement cache (.witness/measurements.shen) is a COMMITTED
       # proof artifact — the oracle every fits? obligation is discharged against.
@@ -59,6 +59,27 @@ jobs:
 
       - name: Run test suite
         run: npm test
+
+  bun-runtime:
+    name: Default runtime (Bun)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.4.3'
+      - name: Install canvas system dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Run the non-browser suite with Bun
+        run: npm run test:bun
 
   full-gates:
     name: Design Gates (full)
@@ -97,8 +118,8 @@ jobs:
           echo "WITNESS_SHEN_ENGINE=native" >> $GITHUB_ENV
           shen --version
 
-      - name: npm install
-        run: npm install
+      - name: Install locked dependencies
+        run: npm ci
 
       # Same committed-oracle assertion as the fast job: the native kernel path
       # (bin/witness-check.sh) also loads .witness/measurements.shen directly.

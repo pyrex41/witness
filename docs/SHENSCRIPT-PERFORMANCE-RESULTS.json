@@ -1,0 +1,1403 @@
+{
+  "witnessCommit": "59d3d077b44c42ba66d79ede50103c362e242523",
+  "shenScriptCommit": "774f3624d3d27030b3b2759e2c555e77d2a5deaf",
+  "archiveSha256": "a65cce7bf5ca2f17731dd1705154bcbc1f66a4ec1154909f0118647b2a2e7643",
+  "baselineKernel": "Shen 22.4",
+  "candidateKernel": "43.1/ec16a9f",
+  "qualification": {
+    "nonBrowserScriptProcesses": 84,
+    "passed": 84,
+    "cliIsolationControls": 12,
+    "browserGeometry": "OPEN: live browser/server required"
+  },
+  "method": {
+    "rounds": 4,
+    "serialProcesses": 48,
+    "renderWarmups": 50,
+    "renderRequests": 400,
+    "freshProofEnvironmentsPerProcess": 6,
+    "scope": "Shared-host exploratory; candidate profiles share the same 43.1 kernel; vendored comparison changes kernel version too."
+  },
+  "host": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "hardware": "hw.model: Mac17,2\nhw.physicalcpu: 10\nhw.logicalcpu: 10\nhw.memsize: 34359738368\n",
+    "node": "v22.23.3",
+    "bun": "1.4.3",
+    "versions": {
+      "canvas": "3.2.3",
+      "textura": "1.59.0",
+      "@chenglou/pretext": "0.0.8",
+      "@fontsource/jetbrains-mono": "5.2.8",
+      "astring": "1.9.0"
+    },
+    "files": {
+      "node_modules/canvas/package.json": "a0d8fc7c96dc8c05154d93f27d646a09e6dcf74cb8bb6efe7f9179bb22e1e29f",
+      "node_modules/textura/package.json": "4728f6d05a561560f50e89214dda50feb5232cd8310556369753a0c008783a4b",
+      "node_modules/@chenglou/pretext/package.json": "b7306a5ef89f315044ca72bceaf8a9fe4d2d66f96b6e1064228197110ff8bf0d",
+      "node_modules/@fontsource/jetbrains-mono/package.json": "b73f87246637c6d75deb6ea2e131d9e7bb80e348fbda6d871e198d67a66d619c",
+      "node_modules/astring/package.json": "5c23128232b8f794677177349aca206c87776b7fbc0582c474a1560496ed5eb4",
+      "node_modules/canvas/build/Release/canvas.node": "34d2e33ac5228866827aa9d49cd373ef3fe691000614e7fc3fa606d4e36fef2c",
+      "node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff": "658b9ee07b0249cf910a8d6f3d812d46c962bae81d7379a0355b1db35c61586f",
+      "_build/release-consumer/package-lock.json": "6caaf25951eac62011cb08e67dac379ee412a594541baa4744be5f02fd8be2c7"
+    },
+    "load": [
+      29.8056640625,
+      43.14013671875,
+      35.77880859375
+    ],
+    "load1Range": [
+      25.51123046875,
+      45.2021484375
+    ]
+  },
+  "groups": {
+    "node/check/vendored": {
+      "processWallMs": 5413.292208500001,
+      "phases": {
+        "boot": {
+          "wallMs": 88.76266799999992,
+          "cpuMs": 74.40300000000002,
+          "heapDelta": 10525136.0,
+          "gcCount": 3.5,
+          "gcMs": 1.5670840740203857
+        },
+        "boot-import": {
+          "wallMs": 93.091667,
+          "cpuMs": 47.0995,
+          "heapDelta": 1620664.0,
+          "gcCount": 2.5,
+          "gcMs": 0.8215205073356628
+        },
+        "check": {
+          "wallMs": 78.64233299999961,
+          "cpuMs": 133.762,
+          "heapDelta": -16141876.0,
+          "gcCount": 13.0,
+          "gcMs": 6.396499931812286
+        },
+        "live-probe": {
+          "wallMs": 47.51604199999986,
+          "cpuMs": 65.18849999999999,
+          "heapDelta": 26521332.0,
+          "gcCount": 1.5,
+          "gcMs": 0.5538329482078552
+        },
+        "measurements": {
+          "wallMs": 36.47891600000004,
+          "cpuMs": 81.57000000000001,
+          "heapDelta": 2419676.0,
+          "gcCount": 7.5,
+          "gcMs": 4.675688207149506
+        },
+        "prelude": {
+          "wallMs": 4889.8233535,
+          "cpuMs": 6910.0215,
+          "heapDelta": 93318820.0,
+          "gcCount": 1197.0,
+          "gcMs": 545.5078111290932
+        }
+      },
+      "maxBoundaryRssMiB": 254.1875,
+      "gcAvailable": true,
+      "measuredCpuMs": 7310.8060000000005
+    },
+    "node/check/release": {
+      "processWallMs": 6481.950728999998,
+      "phases": {
+        "boot": {
+          "wallMs": 1114.6316865000008,
+          "cpuMs": 2018.051,
+          "heapDelta": 19628388.0,
+          "gcCount": 147.0,
+          "gcMs": 63.06435668468475
+        },
+        "boot-import": {
+          "wallMs": 42.893563,
+          "cpuMs": 43.128,
+          "heapDelta": 1758628.0,
+          "gcCount": 2.0,
+          "gcMs": 0.6317080855369568
+        },
+        "check": {
+          "wallMs": 45.95704200000034,
+          "cpuMs": 114.32749999999999,
+          "heapDelta": 7655724.0,
+          "gcCount": 6.5,
+          "gcMs": 2.4802310466766357
+        },
+        "live-probe": {
+          "wallMs": 18.43349949999981,
+          "cpuMs": 32.3575,
+          "heapDelta": 6748004.0,
+          "gcCount": 1.5,
+          "gcMs": 0.65900057554245
+        },
+        "measurements": {
+          "wallMs": 33.36162400000035,
+          "cpuMs": 58.631,
+          "heapDelta": 13304540.0,
+          "gcCount": 3.0,
+          "gcMs": 1.00577050447464
+        },
+        "prelude": {
+          "wallMs": 5062.395124999999,
+          "cpuMs": 8801.072,
+          "heapDelta": 40651580.0,
+          "gcCount": 959.0,
+          "gcMs": 426.1448640227318
+        }
+      },
+      "maxBoundaryRssMiB": 249.3671875,
+      "gcAvailable": true,
+      "measuredCpuMs": 11077.167
+    },
+    "node/check/adaptive": {
+      "processWallMs": 6706.252749500002,
+      "phases": {
+        "boot": {
+          "wallMs": 1321.0387290000006,
+          "cpuMs": 2426.1865,
+          "heapDelta": 48786192.0,
+          "gcCount": 135.5,
+          "gcMs": 65.64955735206604
+        },
+        "boot-import": {
+          "wallMs": 48.938271,
+          "cpuMs": 45.813,
+          "heapDelta": 1651888.0,
+          "gcCount": 2.5,
+          "gcMs": 0.8652914762496948
+        },
+        "check": {
+          "wallMs": 77.52972949999918,
+          "cpuMs": 155.5605,
+          "heapDelta": -11299608.0,
+          "gcCount": 5.0,
+          "gcMs": 2.9404165744781494
+        },
+        "live-probe": {
+          "wallMs": 26.208333000000607,
+          "cpuMs": 42.946000000000005,
+          "heapDelta": -4762864.0,
+          "gcCount": 1.5,
+          "gcMs": 0.8830414414405823
+        },
+        "measurements": {
+          "wallMs": 41.54029199999985,
+          "cpuMs": 66.37100000000001,
+          "heapDelta": 494988.0,
+          "gcCount": 2.5,
+          "gcMs": 1.209354043006897
+        },
+        "prelude": {
+          "wallMs": 5051.6480415,
+          "cpuMs": 11101.8845,
+          "heapDelta": 68904692.0,
+          "gcCount": 688.0,
+          "gcMs": 397.3125510811806
+        }
+      },
+      "maxBoundaryRssMiB": 344.765625,
+      "gcAvailable": true,
+      "measuredCpuMs": 13782.070500000002
+    },
+    "node/render/vendored": {
+      "processWallMs": 2689.2311455000026,
+      "phases": {
+        "boot-import": {
+          "wallMs": 45.2303335,
+          "cpuMs": 44.508,
+          "heapDelta": 1735928.0,
+          "gcCount": 2.0,
+          "gcMs": 1.475104033946991
+        },
+        "first-render": {
+          "wallMs": 1448.8635829999998,
+          "cpuMs": 2432.2645,
+          "heapDelta": 44418876.0,
+          "gcCount": 326.5,
+          "gcMs": 113.7363731265068
+        },
+        "invalid-props": {
+          "wallMs": 1.4152914999999666,
+          "cpuMs": 1.4125,
+          "heapDelta": 4054572.0,
+          "gcCount": 0.0,
+          "gcMs": 0.0
+        },
+        "persistent": {
+          "wallMs": 784.7270205,
+          "cpuMs": 868.8315,
+          "heapDelta": 743964.0,
+          "gcCount": 187.5,
+          "gcMs": 41.77491897344589
+        },
+        "reload": {
+          "wallMs": 75.95358299999998,
+          "cpuMs": 10.233,
+          "heapDelta": -2321908.0,
+          "gcCount": 2.0,
+          "gcMs": 0.616084098815918
+        },
+        "runtime-import": {
+          "wallMs": 7.779062500000009,
+          "cpuMs": 5.649,
+          "heapDelta": 530624.0,
+          "gcCount": 1.0,
+          "gcMs": 0.2996875047683716
+        },
+        "second-props": {
+          "wallMs": 2.406541500000003,
+          "cpuMs": 2.3885,
+          "heapDelta": 7740308.0,
+          "gcCount": 0.0,
+          "gcMs": 0.0
+        },
+        "warmup": {
+          "wallMs": 106.04837499999996,
+          "cpuMs": 110.268,
+          "heapDelta": -7951260.0,
+          "gcCount": 24.0,
+          "gcMs": 5.413292586803436
+        }
+      },
+      "maxBoundaryRssMiB": 163.1015625,
+      "gcAvailable": true,
+      "measuredCpuMs": 3535.7635
+    },
+    "node/render/release": {
+      "processWallMs": 2094.4289999999983,
+      "phases": {
+        "boot-import": {
+          "wallMs": 48.40656250000001,
+          "cpuMs": 47.728,
+          "heapDelta": 1750660.0,
+          "gcCount": 2.0,
+          "gcMs": 0.7447704672813416
+        },
+        "first-render": {
+          "wallMs": 1241.1071665,
+          "cpuMs": 2167.383,
+          "heapDelta": 40852012.0,
+          "gcCount": 294.5,
+          "gcMs": 97.7499960064888
+        },
+        "invalid-props": {
+          "wallMs": 1.1364585000000034,
+          "cpuMs": 1.1179999999999999,
+          "heapDelta": 3289280.0,
+          "gcCount": 0.0,
+          "gcMs": 0.0
+        },
+        "persistent": {
+          "wallMs": 582.0904375,
+          "cpuMs": 721.0655,
+          "heapDelta": 2564408.0,
+          "gcCount": 151.0,
+          "gcMs": 34.858832597732544
+        },
+        "reload": {
+          "wallMs": 26.337395499999843,
+          "cpuMs": 8.065,
+          "heapDelta": -7361680.0,
+          "gcCount": 2.0,
+          "gcMs": 0.507561981678009
+        },
+        "runtime-import": {
+          "wallMs": 3.7139165000000034,
+          "cpuMs": 5.3055,
+          "heapDelta": 586480.0,
+          "gcCount": 1.0,
+          "gcMs": 0.3362080454826355
+        },
+        "second-props": {
+          "wallMs": 2.7068119999999,
+          "cpuMs": 2.6334999999999997,
+          "heapDelta": -10104592.0,
+          "gcCount": 1.0,
+          "gcMs": 0.27929091453552246
+        },
+        "warmup": {
+          "wallMs": 85.49502050000001,
+          "cpuMs": 129.12099999999998,
+          "heapDelta": -730528.0,
+          "gcCount": 19.0,
+          "gcMs": 3.957456886768341
+        }
+      },
+      "maxBoundaryRssMiB": 192.3203125,
+      "gcAvailable": true,
+      "measuredCpuMs": 3031.9934999999996
+    },
+    "node/render/adaptive": {
+      "processWallMs": 1955.6490415000098,
+      "phases": {
+        "boot-import": {
+          "wallMs": 41.4314375,
+          "cpuMs": 41.065,
+          "heapDelta": 1712024.0,
+          "gcCount": 2.5,
+          "gcMs": 1.0751870274543762
+        },
+        "first-render": {
+          "wallMs": 1194.0979375,
+          "cpuMs": 2363.04,
+          "heapDelta": 44653828.0,
+          "gcCount": 194.0,
+          "gcMs": 80.99698144197464
+        },
+        "invalid-props": {
+          "wallMs": 1.015354499999944,
+          "cpuMs": 0.976,
+          "heapDelta": 1940568.0,
+          "gcCount": 0.0,
+          "gcMs": 0.0
+        },
+        "persistent": {
+          "wallMs": 494.7398545,
+          "cpuMs": 663.1690000000001,
+          "heapDelta": 1529280.0,
+          "gcCount": 89.5,
+          "gcMs": 23.076727151870728
+        },
+        "reload": {
+          "wallMs": 13.735916500000144,
+          "cpuMs": 6.2225,
+          "heapDelta": -1805808.0,
+          "gcCount": 1.0,
+          "gcMs": 0.2960834503173828
+        },
+        "runtime-import": {
+          "wallMs": 4.766292,
+          "cpuMs": 4.0025,
+          "heapDelta": 782020.0,
+          "gcCount": 0.0,
+          "gcMs": 0.0
+        },
+        "second-props": {
+          "wallMs": 2.3670830000000933,
+          "cpuMs": 2.241,
+          "heapDelta": 3729056.0,
+          "gcCount": 0.0,
+          "gcMs": 0.0
+        },
+        "warmup": {
+          "wallMs": 68.17402050000004,
+          "cpuMs": 120.2245,
+          "heapDelta": -4254500.0,
+          "gcCount": 11.5,
+          "gcMs": 2.9970226287841797
+        }
+      },
+      "maxBoundaryRssMiB": 235.5390625,
+      "gcAvailable": true,
+      "measuredCpuMs": 3222.227
+    },
+    "bun/check/vendored": {
+      "processWallMs": 6358.072770999999,
+      "phases": {
+        "boot": {
+          "wallMs": 55.171916500000194,
+          "cpuMs": 77.48000000000002,
+          "heapDelta": 3344319.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "boot-import": {
+          "wallMs": 39.421083499999995,
+          "cpuMs": 33.5215,
+          "heapDelta": 1091584.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "check": {
+          "wallMs": 113.7565835000002,
+          "cpuMs": 197.0915,
+          "heapDelta": 264456.5,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "live-probe": {
+          "wallMs": 44.8095004999999,
+          "cpuMs": 64.409,
+          "heapDelta": 411480.5,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "measurements": {
+          "wallMs": 43.09406200000011,
+          "cpuMs": 112.0195,
+          "heapDelta": 0.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "prelude": {
+          "wallMs": 5897.6926465,
+          "cpuMs": 9512.491,
+          "heapDelta": 115927805.5,
+          "gcCount": null,
+          "gcMs": null
+        }
+      },
+      "maxBoundaryRssMiB": 246.77465057373047,
+      "gcAvailable": false,
+      "measuredCpuMs": 10005.4465
+    },
+    "bun/check/release": {
+      "processWallMs": 6607.640542000002,
+      "phases": {
+        "boot": {
+          "wallMs": 1912.9758544999993,
+          "cpuMs": 2823.9595,
+          "heapDelta": 57713131.5,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "boot-import": {
+          "wallMs": 43.406146,
+          "cpuMs": 40.1555,
+          "heapDelta": 1091584.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "check": {
+          "wallMs": 47.25904249999974,
+          "cpuMs": 64.16550000000001,
+          "heapDelta": 551160.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "live-probe": {
+          "wallMs": 19.05618800000002,
+          "cpuMs": 27.825000000000003,
+          "heapDelta": 0.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "measurements": {
+          "wallMs": 30.703812500000595,
+          "cpuMs": 85.40800000000002,
+          "heapDelta": 0.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "prelude": {
+          "wallMs": 4459.3863325,
+          "cpuMs": 7592.719,
+          "heapDelta": 85663308.5,
+          "gcCount": null,
+          "gcMs": null
+        }
+      },
+      "maxBoundaryRssMiB": 355.2748336791992,
+      "gcAvailable": false,
+      "measuredCpuMs": 10618.684000000003
+    },
+    "bun/check/adaptive": {
+      "processWallMs": 9716.897000000004,
+      "phases": {
+        "boot": {
+          "wallMs": 5168.631083,
+          "cpuMs": 6090.708500000001,
+          "heapDelta": 85024017.5,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "boot-import": {
+          "wallMs": 71.708625,
+          "cpuMs": 39.809,
+          "heapDelta": 1091584.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "check": {
+          "wallMs": 65.33983300000091,
+          "cpuMs": 82.932,
+          "heapDelta": 1904719.5,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "live-probe": {
+          "wallMs": 21.7535414999993,
+          "cpuMs": 32.9715,
+          "heapDelta": 0.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "measurements": {
+          "wallMs": 50.83568800000103,
+          "cpuMs": 133.922,
+          "heapDelta": 0.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "prelude": {
+          "wallMs": 4326.468833500001,
+          "cpuMs": 7392.7225,
+          "heapDelta": 100566518.5,
+          "gcCount": null,
+          "gcMs": null
+        }
+      },
+      "maxBoundaryRssMiB": 500.31396484375,
+      "gcAvailable": false,
+      "measuredCpuMs": 13659.587000000003
+    },
+    "bun/render/vendored": {
+      "processWallMs": 3063.5792710000087,
+      "phases": {
+        "boot-import": {
+          "wallMs": 42.847562499999995,
+          "cpuMs": 36.79,
+          "heapDelta": 1091584.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "first-render": {
+          "wallMs": 1663.221375,
+          "cpuMs": 3349.706,
+          "heapDelta": 66734059.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "invalid-props": {
+          "wallMs": 1.3370204999999942,
+          "cpuMs": 1.422,
+          "heapDelta": 0.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "persistent": {
+          "wallMs": 907.0905835000001,
+          "cpuMs": 1160.1770000000001,
+          "heapDelta": 1662159.5,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "reload": {
+          "wallMs": 32.31470799999988,
+          "cpuMs": 11.422,
+          "heapDelta": 0.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "runtime-import": {
+          "wallMs": 24.454479,
+          "cpuMs": 3.8295000000000003,
+          "heapDelta": -913169.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "second-props": {
+          "wallMs": 3.8035830000000033,
+          "cpuMs": 5.011,
+          "heapDelta": 0.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "warmup": {
+          "wallMs": 122.60558350000008,
+          "cpuMs": 196.9835,
+          "heapDelta": 1802114.0,
+          "gcCount": null,
+          "gcMs": null
+        }
+      },
+      "maxBoundaryRssMiB": 204.89961624145508,
+      "gcAvailable": false,
+      "measuredCpuMs": 4830.0125
+    },
+    "bun/render/release": {
+      "processWallMs": 3849.488062499997,
+      "phases": {
+        "boot-import": {
+          "wallMs": 44.1709585,
+          "cpuMs": 39.8785,
+          "heapDelta": 1091584.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "first-render": {
+          "wallMs": 2872.3239795,
+          "cpuMs": 5183.5740000000005,
+          "heapDelta": 83935989.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "invalid-props": {
+          "wallMs": 1.9003125000001546,
+          "cpuMs": 1.8775,
+          "heapDelta": 0.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "persistent": {
+          "wallMs": 762.596479,
+          "cpuMs": 1100.0915,
+          "heapDelta": 1300796.5,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "reload": {
+          "wallMs": 18.48064549999981,
+          "cpuMs": 10.549,
+          "heapDelta": 0.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "runtime-import": {
+          "wallMs": 3.2696045,
+          "cpuMs": 3.8899999999999997,
+          "heapDelta": -912506.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "second-props": {
+          "wallMs": 3.485979000000043,
+          "cpuMs": 3.7089999999999996,
+          "heapDelta": 0.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "warmup": {
+          "wallMs": 101.21141699999976,
+          "cpuMs": 168.1805,
+          "heapDelta": 1904669.0,
+          "gcCount": null,
+          "gcMs": null
+        }
+      },
+      "maxBoundaryRssMiB": 259.14197540283203,
+      "gcAvailable": false,
+      "measuredCpuMs": 6387.376
+    },
+    "bun/render/adaptive": {
+      "processWallMs": 6399.605875000009,
+      "phases": {
+        "boot-import": {
+          "wallMs": 41.0252705,
+          "cpuMs": 35.348,
+          "heapDelta": 1091584.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "first-render": {
+          "wallMs": 5421.392812,
+          "cpuMs": 7839.7835,
+          "heapDelta": 110880689.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "invalid-props": {
+          "wallMs": 1.4129999999995562,
+          "cpuMs": 1.382,
+          "heapDelta": 0.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "persistent": {
+          "wallMs": 681.1473954999997,
+          "cpuMs": 1710.193,
+          "heapDelta": 1884043.5,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "reload": {
+          "wallMs": 25.891978999999992,
+          "cpuMs": 11.393,
+          "heapDelta": 0.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "runtime-import": {
+          "wallMs": 3.1973129999999976,
+          "cpuMs": 3.0069999999999997,
+          "heapDelta": -916481.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "second-props": {
+          "wallMs": 4.0574164999998175,
+          "cpuMs": 6.502,
+          "heapDelta": 0.0,
+          "gcCount": null,
+          "gcMs": null
+        },
+        "warmup": {
+          "wallMs": 124.7052705000001,
+          "cpuMs": 241.3395,
+          "heapDelta": 2842953.0,
+          "gcCount": null,
+          "gcMs": null
+        }
+      },
+      "maxBoundaryRssMiB": 347.0327606201172,
+      "gcAvailable": false,
+      "measuredCpuMs": 9875.3245
+    }
+  },
+  "pairedCpuReduction": {
+    "node/check/vendored->release": {
+      "medianPercent": -55.244189713429726,
+      "wins": 0,
+      "samplesPercent": [
+        -30.535777815826727,
+        -64.08283339801066,
+        -61.628402294258855,
+        -48.8599771326006
+      ]
+    },
+    "node/check/release->adaptive": {
+      "medianPercent": -23.600585793177963,
+      "wins": 0,
+      "samplesPercent": [
+        -35.38681595373492,
+        -16.83973560513483,
+        -18.82950631012392,
+        -28.371665276232005
+      ]
+    },
+    "node/render/vendored->release": {
+      "medianPercent": 19.42614744453953,
+      "wins": 3,
+      "samplesPercent": [
+        38.842376026738776,
+        15.713503645654981,
+        23.138791243424084,
+        -14.237553150994064
+      ]
+    },
+    "node/render/release->adaptive": {
+      "medianPercent": 7.738446433175889,
+      "wins": 4,
+      "samplesPercent": [
+        1.690147018682675,
+        11.785087696599273,
+        13.678319278537288,
+        3.6918051697525045
+      ]
+    },
+    "bun/check/vendored->release": {
+      "medianPercent": -12.731626264500507,
+      "wins": 1,
+      "samplesPercent": [
+        -13.797480774524008,
+        -17.95103496042263,
+        -11.665771754477007,
+        18.5186636099955
+      ]
+    },
+    "bun/check/release->adaptive": {
+      "medianPercent": -28.644178072537173,
+      "wins": 0,
+      "samplesPercent": [
+        -32.671220722997084,
+        -24.61713542207726,
+        -23.280815253371735,
+        -34.71022673002726
+      ]
+    },
+    "bun/render/vendored->release": {
+      "medianPercent": 2.6389941441922358,
+      "wins": 2,
+      "samplesPercent": [
+        22.351424629216922,
+        -4.426803062103768,
+        9.70479135048824,
+        -20.721414190807195
+      ]
+    },
+    "bun/render/release->adaptive": {
+      "medianPercent": -63.740480295150206,
+      "wins": 0,
+      "samplesPercent": [
+        -72.36386474196219,
+        -55.11709584833822,
+        -86.7239046622858,
+        -41.75678713738624
+      ]
+    }
+  },
+  "promiseDiagnostics": {
+    "render/vendored": {
+      "boot-import": 7,
+      "runtime-import": 122,
+      "first-render": 24207768,
+      "second-props": 39659,
+      "warmup": 1982853,
+      "persistent": 15862803,
+      "invalid-props": 20875,
+      "reload": 156757
+    },
+    "check/adaptive": {
+      "boot-import": 7,
+      "boot": 1842561,
+      "measurements": 82356,
+      "prelude": 26582352,
+      "live-probe": 37986,
+      "check": 159272
+    },
+    "render/release": {
+      "boot-import": 7,
+      "runtime-import": 122,
+      "first-render": 13596829,
+      "second-props": 24489,
+      "warmup": 1224403,
+      "persistent": 9795203,
+      "invalid-props": 12973,
+      "reload": 101419
+    },
+    "render/adaptive": {
+      "boot-import": 7,
+      "runtime-import": 122,
+      "first-render": 6300213,
+      "second-props": 10067,
+      "warmup": 503394,
+      "persistent": 4027128,
+      "invalid-props": 5314,
+      "reload": 39274
+    },
+    "check/release": {
+      "boot-import": 7,
+      "boot": 2093000,
+      "measurements": 203106,
+      "prelude": 49808418,
+      "live-probe": 102762,
+      "check": 399224
+    },
+    "check/vendored": {
+      "boot-import": 7,
+      "boot": 53664,
+      "measurements": 300174,
+      "prelude": 94233918,
+      "live-probe": 243270,
+      "check": 975182
+    }
+  },
+  "nestedLoadDiagnostics": {
+    "bun-vendored": [
+      {
+        "file": ".witness/measurements.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 10.854333999999994,
+        "exclusiveMs": 10.854333999999994
+      },
+      {
+        "file": "shen/proofs.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 188.50854199999998,
+        "exclusiveMs": 188.50854199999998
+      },
+      {
+        "file": "shen/errors.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 107.11529099999996,
+        "exclusiveMs": 107.11529099999996
+      },
+      {
+        "file": "shen/tailwind.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 158.27045800000008,
+        "exclusiveMs": 158.27045800000008
+      },
+      {
+        "file": "shen/trust.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 30.39970900000003,
+        "exclusiveMs": 30.39970900000003
+      },
+      {
+        "file": "specs/ui/tokens.shen",
+        "depth": 2,
+        "childrenMs": 0,
+        "wallMs": 32.504291999999964,
+        "exclusiveMs": 32.504291999999964
+      },
+      {
+        "file": "specs/ui/properties/alert-properties.shen",
+        "depth": 1,
+        "childrenMs": 32.504291999999964,
+        "wallMs": 100.01787500000012,
+        "exclusiveMs": 67.51358300000015
+      },
+      {
+        "file": "specs/ui/tokens.shen",
+        "depth": 2,
+        "childrenMs": 0,
+        "wallMs": 14.895958999999948,
+        "exclusiveMs": 14.895958999999948
+      },
+      {
+        "file": "specs/ui/properties/card-properties.shen",
+        "depth": 1,
+        "childrenMs": 14.895958999999948,
+        "wallMs": 288.1021249999999,
+        "exclusiveMs": 273.20616599999994
+      },
+      {
+        "file": "shen/witness-sbcl.shen",
+        "depth": 0,
+        "childrenMs": 872.414,
+        "wallMs": 882.6502089999999,
+        "exclusiveMs": 10.236208999999917
+      },
+      {
+        "file": "specs/design/witness-core.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 58.45308399999999,
+        "exclusiveMs": 58.45308399999999
+      },
+      {
+        "file": "_build/fixtures/boundary-31.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 16.512583999999833,
+        "exclusiveMs": 16.512583999999833
+      }
+    ],
+    "node-adaptive": [
+      {
+        "file": ".witness/measurements.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 9.974125000000072,
+        "exclusiveMs": 9.974125000000072
+      },
+      {
+        "file": "shen/proofs.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 128.20958400000006,
+        "exclusiveMs": 128.20958400000006
+      },
+      {
+        "file": "shen/errors.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 46.25762499999996,
+        "exclusiveMs": 46.25762499999996
+      },
+      {
+        "file": "shen/tailwind.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 102.16291699999988,
+        "exclusiveMs": 102.16291699999988
+      },
+      {
+        "file": "shen/trust.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 9.233875000000126,
+        "exclusiveMs": 9.233875000000126
+      },
+      {
+        "file": "specs/ui/tokens.shen",
+        "depth": 2,
+        "childrenMs": 0,
+        "wallMs": 9.497333000000026,
+        "exclusiveMs": 9.497333000000026
+      },
+      {
+        "file": "specs/ui/properties/alert-properties.shen",
+        "depth": 1,
+        "childrenMs": 9.497333000000026,
+        "wallMs": 67.87795799999981,
+        "exclusiveMs": 58.38062499999978
+      },
+      {
+        "file": "specs/ui/tokens.shen",
+        "depth": 2,
+        "childrenMs": 0,
+        "wallMs": 7.0496250000001055,
+        "exclusiveMs": 7.0496250000001055
+      },
+      {
+        "file": "specs/ui/properties/card-properties.shen",
+        "depth": 1,
+        "childrenMs": 7.0496250000001055,
+        "wallMs": 211.22241699999995,
+        "exclusiveMs": 204.17279199999984
+      },
+      {
+        "file": "shen/witness-sbcl.shen",
+        "depth": 0,
+        "childrenMs": 564.9643759999998,
+        "wallMs": 571.356833,
+        "exclusiveMs": 6.392457000000263
+      },
+      {
+        "file": "specs/design/witness-core.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 21.92224999999985,
+        "exclusiveMs": 21.92224999999985
+      },
+      {
+        "file": "_build/fixtures/boundary-31.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 2.0276249999999436,
+        "exclusiveMs": 2.0276249999999436
+      }
+    ],
+    "node-vendored": [
+      {
+        "file": ".witness/measurements.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 11.908542000000011,
+        "exclusiveMs": 11.908542000000011
+      },
+      {
+        "file": "shen/proofs.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 147.59579200000002,
+        "exclusiveMs": 147.59579200000002
+      },
+      {
+        "file": "shen/errors.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 58.981667000000016,
+        "exclusiveMs": 58.981667000000016
+      },
+      {
+        "file": "shen/tailwind.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 191.17525,
+        "exclusiveMs": 191.17525
+      },
+      {
+        "file": "shen/trust.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 15.205290999999988,
+        "exclusiveMs": 15.205290999999988
+      },
+      {
+        "file": "specs/ui/tokens.shen",
+        "depth": 2,
+        "childrenMs": 0,
+        "wallMs": 22.49458400000003,
+        "exclusiveMs": 22.49458400000003
+      },
+      {
+        "file": "specs/ui/properties/alert-properties.shen",
+        "depth": 1,
+        "childrenMs": 22.49458400000003,
+        "wallMs": 76.16562499999998,
+        "exclusiveMs": 53.671040999999946
+      },
+      {
+        "file": "specs/ui/tokens.shen",
+        "depth": 2,
+        "childrenMs": 0,
+        "wallMs": 12.111541000000102,
+        "exclusiveMs": 12.111541000000102
+      },
+      {
+        "file": "specs/ui/properties/card-properties.shen",
+        "depth": 1,
+        "childrenMs": 12.111541000000102,
+        "wallMs": 217.99808299999995,
+        "exclusiveMs": 205.88654199999985
+      },
+      {
+        "file": "shen/witness-sbcl.shen",
+        "depth": 0,
+        "childrenMs": 707.1217079999999,
+        "wallMs": 716.350209,
+        "exclusiveMs": 9.228501000000051
+      },
+      {
+        "file": "specs/design/witness-core.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 62.51341600000012,
+        "exclusiveMs": 62.51341600000012
+      },
+      {
+        "file": "_build/fixtures/boundary-31.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 57.61837499999979,
+        "exclusiveMs": 57.61837499999979
+      }
+    ],
+    "node-release": [
+      {
+        "file": ".witness/measurements.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 7.669249999999977,
+        "exclusiveMs": 7.669249999999977
+      },
+      {
+        "file": "shen/proofs.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 97.08612499999998,
+        "exclusiveMs": 97.08612499999998
+      },
+      {
+        "file": "shen/errors.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 42.32970799999998,
+        "exclusiveMs": 42.32970799999998
+      },
+      {
+        "file": "shen/tailwind.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 117.63779200000005,
+        "exclusiveMs": 117.63779200000005
+      },
+      {
+        "file": "shen/trust.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 11.082458000000088,
+        "exclusiveMs": 11.082458000000088
+      },
+      {
+        "file": "specs/ui/tokens.shen",
+        "depth": 2,
+        "childrenMs": 0,
+        "wallMs": 11.213792000000012,
+        "exclusiveMs": 11.213792000000012
+      },
+      {
+        "file": "specs/ui/properties/alert-properties.shen",
+        "depth": 1,
+        "childrenMs": 11.213792000000012,
+        "wallMs": 56.62991599999998,
+        "exclusiveMs": 45.41612399999997
+      },
+      {
+        "file": "specs/ui/tokens.shen",
+        "depth": 2,
+        "childrenMs": 0,
+        "wallMs": 10.22404199999994,
+        "exclusiveMs": 10.22404199999994
+      },
+      {
+        "file": "specs/ui/properties/card-properties.shen",
+        "depth": 1,
+        "childrenMs": 10.22404199999994,
+        "wallMs": 180.746083,
+        "exclusiveMs": 170.52204100000006
+      },
+      {
+        "file": "shen/witness-sbcl.shen",
+        "depth": 0,
+        "childrenMs": 505.5120820000001,
+        "wallMs": 511.67074999999994,
+        "exclusiveMs": 6.158667999999864
+      },
+      {
+        "file": "specs/design/witness-core.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 31.746624999999995,
+        "exclusiveMs": 31.746624999999995
+      },
+      {
+        "file": "_build/fixtures/boundary-31.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 2.7583329999999933,
+        "exclusiveMs": 2.7583329999999933
+      }
+    ],
+    "bun-release": [
+      {
+        "file": ".witness/measurements.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 12.405750000000126,
+        "exclusiveMs": 12.405750000000126
+      },
+      {
+        "file": "shen/proofs.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 145.61633299999994,
+        "exclusiveMs": 145.61633299999994
+      },
+      {
+        "file": "shen/errors.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 66.31683300000009,
+        "exclusiveMs": 66.31683300000009
+      },
+      {
+        "file": "shen/tailwind.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 155.67158399999994,
+        "exclusiveMs": 155.67158399999994
+      },
+      {
+        "file": "shen/trust.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 9.466290999999956,
+        "exclusiveMs": 9.466290999999956
+      },
+      {
+        "file": "specs/ui/tokens.shen",
+        "depth": 2,
+        "childrenMs": 0,
+        "wallMs": 12.034750000000031,
+        "exclusiveMs": 12.034750000000031
+      },
+      {
+        "file": "specs/ui/properties/alert-properties.shen",
+        "depth": 1,
+        "childrenMs": 12.034750000000031,
+        "wallMs": 65.13620800000012,
+        "exclusiveMs": 53.10145800000009
+      },
+      {
+        "file": "specs/ui/tokens.shen",
+        "depth": 2,
+        "childrenMs": 0,
+        "wallMs": 9.038666000000148,
+        "exclusiveMs": 9.038666000000148
+      },
+      {
+        "file": "specs/ui/properties/card-properties.shen",
+        "depth": 1,
+        "childrenMs": 9.038666000000148,
+        "wallMs": 243.97066700000005,
+        "exclusiveMs": 234.9320009999999
+      },
+      {
+        "file": "shen/witness-sbcl.shen",
+        "depth": 0,
+        "childrenMs": 686.1779160000001,
+        "wallMs": 692.380958,
+        "exclusiveMs": 6.2030419999998685
+      },
+      {
+        "file": "specs/design/witness-core.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 20.947958999999855,
+        "exclusiveMs": 20.947958999999855
+      },
+      {
+        "file": "_build/fixtures/boundary-31.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 2.558958000000075,
+        "exclusiveMs": 2.558958000000075
+      }
+    ],
+    "bun-adaptive": [
+      {
+        "file": ".witness/measurements.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 14.44150000000036,
+        "exclusiveMs": 14.44150000000036
+      },
+      {
+        "file": "shen/proofs.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 170.56383300000016,
+        "exclusiveMs": 170.56383300000016
+      },
+      {
+        "file": "shen/errors.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 49.93320799999992,
+        "exclusiveMs": 49.93320799999992
+      },
+      {
+        "file": "shen/tailwind.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 168.7414160000003,
+        "exclusiveMs": 168.7414160000003
+      },
+      {
+        "file": "shen/trust.shen",
+        "depth": 1,
+        "childrenMs": 0,
+        "wallMs": 19.82891600000039,
+        "exclusiveMs": 19.82891600000039
+      },
+      {
+        "file": "specs/ui/tokens.shen",
+        "depth": 2,
+        "childrenMs": 0,
+        "wallMs": 11.539458000000195,
+        "exclusiveMs": 11.539458000000195
+      },
+      {
+        "file": "specs/ui/properties/alert-properties.shen",
+        "depth": 1,
+        "childrenMs": 11.539458000000195,
+        "wallMs": 76.1476249999996,
+        "exclusiveMs": 64.60816699999941
+      },
+      {
+        "file": "specs/ui/tokens.shen",
+        "depth": 2,
+        "childrenMs": 0,
+        "wallMs": 12.271749999999884,
+        "exclusiveMs": 12.271749999999884
+      },
+      {
+        "file": "specs/ui/properties/card-properties.shen",
+        "depth": 1,
+        "childrenMs": 12.271749999999884,
+        "wallMs": 222.4138750000002,
+        "exclusiveMs": 210.1421250000003
+      },
+      {
+        "file": "shen/witness-sbcl.shen",
+        "depth": 0,
+        "childrenMs": 707.6288730000006,
+        "wallMs": 715.293584,
+        "exclusiveMs": 7.664710999999443
+      },
+      {
+        "file": "specs/design/witness-core.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 26.90875000000051,
+        "exclusiveMs": 26.90875000000051
+      },
+      {
+        "file": "_build/fixtures/boundary-31.shen",
+        "depth": 0,
+        "childrenMs": 0,
+        "wallMs": 4.652208000000428,
+        "exclusiveMs": 4.652208000000428
+      }
+    ]
+  },
+  "evidenceSha256": {
+    "_build/paired-20261025/identity.json": "0d3541debb9d41633d8527ff25399dc830ed446adc847751a523525af609f00d",
+    "_build/paired-20261025/rows.json": "c41187f7f3f7e96a7a9cdfde8fbba3c26e08ceba1696f5b3d0c64bdf92ef7d50",
+    "_build/qualification-final/results.json": "0bbdffdc502430a377a5f0ffc15ee1a8d7e254407e480e968a5bed7117fe8b30",
+    "_build/isolation-final-v3/results.json": "399faafc820a09e1d1a70e8c80c92d5ec7c1d21e12682d37a24ff8ab3e387e29",
+    "_build/diagnostics-20261025/hotspots.json": "aab3ad010140c3a30ca4cd3e8dcc408a46a7437be9142f7981488608c5a75f9e"
+  }
+}

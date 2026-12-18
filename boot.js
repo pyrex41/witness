@@ -26,7 +26,7 @@ ensurePinnedFont();
 
 const fs = require('fs');
 const path = require('path');
-const Shen = require('./vendor/shen-script/lib/shen.js');
+const Shen = require('./lib/shen-runtime');
 const { init, computeLayout } = require('textura');
 const { prepareWithSegments, layoutWithLines } = require('@chenglou/pretext');
 
@@ -74,11 +74,18 @@ async function boot(options = {}) {
     // reported against the same location it always was.
     return path.join(__dirname, p);
   };
+  // Kernel load announcements must not precede CLI HTML or leak into Astro
+  // output. Exceptions still propagate. Opt into announcements with verbose.
+  const quietOutput = { write: byte => byte, writeString: text => text, close: () => null };
   const $ = await new Shen({
     openRead: p => new InStream(resolveShenPath(p)),
     openWrite: p => new OutStream(resolveShenPath(p)),
     InStream,
     OutStream,
+    ...(!options.verbose ? {
+      stoutput: quietOutput,
+      isOutStream: x => x === quietOutput || x instanceof OutStream,
+    } : {}),
   });
   await init();
 

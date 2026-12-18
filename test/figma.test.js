@@ -140,11 +140,11 @@ async function main() {
 
   // --- abs helper ---
   console.log('\nabs helper:');
-  const absPos = await $.exec('(abs 5)');
+  const absPos = await $.exec('(witness-abs 5)');
   check('abs of positive', absPos === 5, absPos);
-  const absNeg = await $.exec('(abs -7)');
+  const absNeg = await $.exec('(witness-abs -7)');
   check('abs of negative', absNeg === 7, absNeg);
-  const absZero = await $.exec('(abs 0)');
+  const absZero = await $.exec('(witness-abs 0)');
   check('abs of zero', absZero === 0, absZero);
 
   // --- verify-figma: matching layout ---

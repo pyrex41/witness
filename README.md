@@ -11,7 +11,8 @@
 ### Where does it run?
 
 - **Proofs run at build time, in Node.js 20+** (macOS or Linux, locally or in CI).
-  Shen runs in-process through the vendored ShenScript, and text is measured on
+  Shen 43.1 (including PR 117) runs in-process through pinned ShenScript 1.1.0-rc.1,
+  and text is measured on
   `node-canvas`, so you need no Shen install and no browser.
 - **What you ship has no proofs in it.** You get static HTML (`witness render`),
   an Astro site (`witness/astro`), or typed React/TSX from the emitter. The
@@ -21,6 +22,9 @@
   between the two (the verdicts in these examples don't). To measure what
   users see, pin real font files in `.witness/fonts.json`
   ([details](docs/TUTORIAL.md#fonts-the-one-environment-detail-that-changes-numbers)).
+
+See [the Shen 43.1 upgrade notes](docs/SHEN-43.1-UPGRADE.md) for the runtime pin
+and Node/Bun validation.
 
 ## Quick start
 
@@ -122,7 +126,7 @@ That "erasure" is literal, and you can watch it happen. Once text is measured (a
 
 ```
 Shen kernel          — types, Prolog, defcc, macros
-ShenScript           — runs Shen on JS, 60KB, 50ms startup
+ShenScript           — pinned 1.1.0-rc.1, community Shen 43.1/ec16a9f
 Textura              — Pretext + Yoga: full DOM-free layout
   ├─ Pretext         — pure text measurement, 0.09ms/500 texts
   └─ Yoga WASM       — Facebook's flexbox engine (React Native)

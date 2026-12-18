@@ -1,0 +1,245 @@
+{
+  "source": "Witness 59d3d07 plus local 43.1 migration; default pinned ShenScript 774f362/1.1.0-rc.1",
+  "scope": "4 reversed pairs per engine/workload; 6 fresh proof environments or 400 warm renders per process; actual production has no preload; both profiles use quiet boot",
+  "processes": 32,
+  "load1Range": [
+    14.837890625,
+    19.63671875
+  ],
+  "groups": {
+    "node/check": {
+      "vendored": {
+        "processWallMs": 4539.279624500001,
+        "measuredCpuMs": 6243.34,
+        "maxBoundaryRssMiB": 256.0,
+        "gcAvailable": true,
+        "boot": {
+          "wallMs": 68.21502050000029,
+          "cpuMs": 65.65599999999999
+        },
+        "prelude": {
+          "wallMs": 3977.778541,
+          "cpuMs": 5867.825000000001
+        },
+        "check": {
+          "wallMs": 66.86106350000034,
+          "cpuMs": 126.38050000000001
+        },
+        "gcCount": 1226.5
+      },
+      "production": {
+        "processWallMs": 6296.251020500002,
+        "measuredCpuMs": 10916.697500000002,
+        "maxBoundaryRssMiB": 243.2734375,
+        "gcAvailable": true,
+        "boot": {
+          "wallMs": 1029.7468339999998,
+          "cpuMs": 1873.498
+        },
+        "prelude": {
+          "wallMs": 5044.8904999999995,
+          "cpuMs": 8805.1305
+        },
+        "check": {
+          "wallMs": 43.501291500000264,
+          "cpuMs": 102.221
+        },
+        "gcCount": 1120.0
+      },
+      "paired": {
+        "wallMs": {
+          "reductionMedianPercent": -51.50893341950008,
+          "wins": 0,
+          "samplesPercent": [
+            -8.932268188031145,
+            -59.55930746585272,
+            -43.458559373147445,
+            -69.80000558395989
+          ]
+        },
+        "cpuMs": {
+          "reductionMedianPercent": -74.95052110688098,
+          "wins": 0,
+          "samplesPercent": [
+            -69.53525011827213,
+            -79.71785239929581,
+            -70.18318981446615,
+            -91.68439924992438
+          ]
+        }
+      }
+    },
+    "node/render": {
+      "vendored": {
+        "processWallMs": 2068.6829164999976,
+        "measuredCpuMs": 2985.2885,
+        "maxBoundaryRssMiB": 162.5234375,
+        "gcAvailable": true,
+        "first-render": {
+          "wallMs": 1264.8135415000002,
+          "cpuMs": 2182.2535
+        },
+        "persistent": {
+          "wallMs": 592.313083,
+          "cpuMs": 662.928
+        },
+        "gcCount": 543.5
+      },
+      "production": {
+        "processWallMs": 1882.615979499998,
+        "measuredCpuMs": 2758.5955000000004,
+        "maxBoundaryRssMiB": 189.15625,
+        "gcAvailable": true,
+        "first-render": {
+          "wallMs": 1135.9238955,
+          "cpuMs": 2027.335
+        },
+        "persistent": {
+          "wallMs": 517.7775210000001,
+          "cpuMs": 624.0635
+        },
+        "gcCount": 471.5
+      },
+      "paired": {
+        "wallMs": {
+          "reductionMedianPercent": 8.86508501199832,
+          "wins": 3,
+          "samplesPercent": [
+            17.141167038609183,
+            0.5890029853874545,
+            23.204672624997958,
+            -41.362737743220414
+          ]
+        },
+        "cpuMs": {
+          "reductionMedianPercent": 2.453129932059472,
+          "wins": 2,
+          "samplesPercent": [
+            11.077492854082415,
+            -6.171232989963471,
+            15.512735354187479,
+            -36.570358978725224
+          ]
+        }
+      }
+    },
+    "bun/check": {
+      "vendored": {
+        "processWallMs": 5667.935916500002,
+        "measuredCpuMs": 9258.587,
+        "maxBoundaryRssMiB": 241.61057662963867,
+        "gcAvailable": false,
+        "boot": {
+          "wallMs": 109.04331250000003,
+          "cpuMs": 80.4795
+        },
+        "prelude": {
+          "wallMs": 5055.923938,
+          "cpuMs": 8779.0405
+        },
+        "check": {
+          "wallMs": 81.07466599999918,
+          "cpuMs": 192.2885
+        },
+        "gcCount": null
+      },
+      "production": {
+        "processWallMs": 7002.2863330000055,
+        "measuredCpuMs": 11220.859499999997,
+        "maxBoundaryRssMiB": 360.7435722351074,
+        "gcAvailable": false,
+        "boot": {
+          "wallMs": 2101.238707,
+          "cpuMs": 2836.5969999999998
+        },
+        "prelude": {
+          "wallMs": 4688.328229500001,
+          "cpuMs": 8129.543000000001
+        },
+        "check": {
+          "wallMs": 49.12110499999994,
+          "cpuMs": 69.2665
+        },
+        "gcCount": null
+      },
+      "paired": {
+        "wallMs": {
+          "reductionMedianPercent": -32.68153948857258,
+          "wins": 0,
+          "samplesPercent": [
+            -50.33608571479129,
+            -15.026993262353884,
+            -0.21468439697955866,
+            -78.10281467315099
+          ]
+        },
+        "cpuMs": {
+          "reductionMedianPercent": -24.046497788070475,
+          "wins": 0,
+          "samplesPercent": [
+            -48.34620897135675,
+            -9.640186164011034,
+            -3.1325486963470484,
+            -38.452809412129916
+          ]
+        }
+      }
+    },
+    "bun/render": {
+      "vendored": {
+        "processWallMs": 2642.048541500001,
+        "measuredCpuMs": 4963.129999999999,
+        "maxBoundaryRssMiB": 209.00120162963867,
+        "gcAvailable": false,
+        "first-render": {
+          "wallMs": 1594.207375,
+          "cpuMs": 3664.508
+        },
+        "persistent": {
+          "wallMs": 821.535979,
+          "cpuMs": 1052.8385
+        },
+        "gcCount": null
+      },
+      "production": {
+        "processWallMs": 3587.850875000001,
+        "measuredCpuMs": 6847.8405,
+        "maxBoundaryRssMiB": 262.9388847351074,
+        "gcAvailable": false,
+        "first-render": {
+          "wallMs": 2463.2872500000003,
+          "cpuMs": 5383.489
+        },
+        "persistent": {
+          "wallMs": 878.667438,
+          "cpuMs": 1199.2205
+        },
+        "gcCount": null
+      },
+      "paired": {
+        "wallMs": {
+          "reductionMedianPercent": 10.375450883950105,
+          "wins": 3,
+          "samplesPercent": [
+            4.0842849972559385,
+            16.66661677064427,
+            -18.616253098126556,
+            22.786939091270963
+          ]
+        },
+        "cpuMs": {
+          "reductionMedianPercent": 2.199404595721249,
+          "wins": 2,
+          "samplesPercent": [
+            -7.757320572036419,
+            12.156129763478917,
+            -20.377051610084873,
+            12.201852432187755
+          ]
+        }
+      }
+    }
+  },
+  "identitySha256": "3cb6f99732f5d2ffb4678dfe8e349859e8967785bc4c2c15eaed3831989c279c",
+  "rowsSha256": "2d42f67ff3cc05ac63a133926c0b6ac5dcff8a81d6da84b9a555c2319986649d"
+}

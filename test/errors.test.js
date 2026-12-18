@@ -63,11 +63,11 @@ async function main() {
 
   // --- ceiling helper ---
   console.log('\nceiling:');
-  const c1 = await $.exec('(ceiling 3.2)');
+  const c1 = await $.exec('(witness-ceiling 3.2)');
   check('ceiling 3.2 = 4', c1 === 4, c1);
-  const c2 = await $.exec('(ceiling 5.0)');
+  const c2 = await $.exec('(witness-ceiling 5.0)');
   check('ceiling 5.0 = 5', c2 === 5, c2);
-  const c3 = await $.exec('(ceiling 0.1)');
+  const c3 = await $.exec('(witness-ceiling 0.1)');
   check('ceiling 0.1 = 1', c3 === 1, c3);
 
   // --- Summary ---

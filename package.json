@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "description": "Shen extension that makes layout overflow a compile-time type error",
   "main": "boot.js",
+  "engines": {
+    "node": ">=20"
+  },
   "exports": {
     ".": "./boot.js",
     "./astro": "./astro/index.js",
@@ -20,7 +23,9 @@
     "witness-loop": "./bin/witness-loop.sh"
   },
   "scripts": {
-    "test": "node test/smoke.js && node test/cli.test.js && node test/layout.test.js && node test/proofs.test.js && node test/tc-enforcement.test.js && node test/trust.test.js && node test/responsive.test.js && node test/astro-runtime.test.js",
+    "test": "node test/run.js",
+    "test:bun": "bun test/run.js",
+    "test:runtime": "node test/runtime.test.js",
     "smoke": "node test/smoke.js",
     "test:cli": "node test/cli.test.js",
     "test:geometry": "node test/geometry.test.js",
@@ -38,6 +43,7 @@
     "astring": "^1.4.3",
     "awaitify-stream": "^1.0.2",
     "canvas": "^3.2.2",
+    "shen-script": "https://github.com/pyrex41/ShenScript/releases/download/v1.1.0-rc.1/shen-script-1.1.0-rc.1.tgz",
     "textura": "^1.1.1"
   },
   "devDependencies": {

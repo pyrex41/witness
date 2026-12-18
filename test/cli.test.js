@@ -52,6 +52,12 @@ test('witness --help shows usage', () => {
   if (!out.includes('Usage:')) throw new Error('Missing usage text');
 });
 
+test('render stdout contains only the HTML document', () => {
+  const out = run('render examples/card.shen');
+  if (!/^<!doctype html>/i.test(out.trimStart())) throw new Error('Kernel announcements polluted HTML stdout');
+  if (!/<\/html>\s*$/i.test(out)) throw new Error('Incomplete HTML document');
+});
+
 // Test 2: dev check counter example passes (Tier 1: static text assertions)
 test('witness dev examples/counter.shen passes', () => {
   const out = run('dev examples/counter.shen');
